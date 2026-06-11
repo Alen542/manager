@@ -1,0 +1,9 @@
+SET_NAME: Group_Tamil_Shows
+TARGET_ID: -1002345678901
+TARGET_TYPE: topic
+TOPIC_ID: 12345
+
+Bharathi Kannamma: 720p, 1080p
+Chinna Thambi: 480p, 720p
+Naam Iruvar Namakku Iruvar: 1080p
+Baakiyalakshmi: 720p

@@ -1,0 +1,12 @@
+SET_NAME: Channel_Hindi_Serials
+TARGET_ID: -1001234567890
+TARGET_TYPE: channel
+
+Kusum: 720p, 1080p
+Mithai: 480p, 720p, 1080p
+Gouri: 1080p
+Pushpa Impossible: 480p, 720p
+Anupamaa: 720p, 1080p
+Yeh Rishta Kya Kehlata Hai: 480p, 720p
+Ghum Hai Kisikey Pyaar Meiin: 1080p
+Udne Ki Aasha: 720p, 1080p
